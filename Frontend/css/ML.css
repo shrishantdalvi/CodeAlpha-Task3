@@ -1,0 +1,339 @@
+
+/* =====================================
+   IRIS AI - MACHINE LEARNING PAGE
+   Botanical Ivory Theme
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ivory: #F7F6F0;
+    --warm-white: #FEFDFA;
+    --forest-green: #214832;
+    --lavender: #A29BBB;
+    --text-dark: #42483F;
+    --text-muted: #77796F;
+    --border: #E4E1D8;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--ivory);
+    color: var(--text-dark);
+}
+
+.ml-page {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 70px 0;
+}
+
+/* HERO SECTION */
+
+.ml-hero {
+    text-align: center;
+    padding: 65px 20px 85px;
+}
+
+.section-label {
+    color: #817895;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.ml-hero h1 {
+    font-family: Georgia, serif;
+    color: var(--forest-green);
+    font-size: clamp(34px, 5vw, 58px);
+    margin: 22px 0;
+}
+
+.ml-hero h1 span {
+    color: var(--lavender);
+    font-style: italic;
+}
+
+.ml-hero p {
+    max-width: 720px;
+    margin: auto;
+    color: var(--text-muted);
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* COMMON SECTIONS */
+
+.model-overview,
+.trained-tree-section,
+.path-explorer {
+    margin-top: 65px;
+}
+
+.model-overview h2,
+.trained-tree-section h2,
+.path-explorer h2 {
+    font-family: Georgia, serif;
+    color: var(--forest-green);
+    font-size: 30px;
+    margin-bottom: 16px;
+}
+
+.trained-tree-section > p,
+.path-explorer > p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* MODEL STATISTICS */
+
+.model-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.stat-card {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(40, 55, 40, 0.035);
+}
+
+.stat-card h3 {
+    font-family: Georgia, serif;
+    color: var(--forest-green);
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* TREE CONTAINER */
+
+#decisionTreeContainer {
+    width: 100%;
+    min-height: 250px;
+    overflow-x: auto;
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(40, 55, 40, 0.035);
+}
+
+#treeLoadingMessage {
+    color: var(--text-muted);
+    text-align: center;
+    padding: 70px 10px;
+}
+
+/* PATH EXPLORER */
+
+#pathExplorerContainer {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(40, 55, 40, 0.035);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .ml-page {
+        width: 92%;
+        padding: 35px 0;
+    }
+
+    .model-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .ml-hero {
+        padding: 40px 10px 55px;
+    }
+
+    .ml-hero h1 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* =====================================
+   DECISION TREE NODE VISUALIZATION
+===================================== */
+
+.tree-wrapper {
+    width: max-content;
+    min-width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+.tree-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tree-card {
+    width: 190px;
+    padding: 17px 12px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 4px 14px rgba(40, 55, 40, 0.07);
+}
+
+.tree-card strong {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.tree-card p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.tree-card small {
+    font-size: 11px;
+}
+
+/* Decision nodes */
+
+.decision-node {
+    background: #214832;
+    color: #ffffff;
+    border: 1px solid #214832;
+}
+
+/* Leaf nodes */
+
+.leaf-node {
+    background: #F0ECF6;
+    color: #51466A;
+    border: 1px solid #CFC5DE;
+}
+
+/* Child branches */
+
+.tree-children {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 35px;
+    position: relative;
+    padding-top: 35px;
+}
+
+.tree-branch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* Connecting lines */
+
+.tree-children::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 25%;
+    right: 25%;
+    height: 1px;
+    background: #B9B5A9;
+}
+
+.tree-branch::before {
+    content: "";
+    position: absolute;
+    top: -35px;
+    height: 35px;
+    width: 1px;
+    background: #B9B5A9;
+}
+
+/* Branch labels */
+
+.branch-label {
+    position: absolute;
+    top: -25px;
+    color: #817895;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    background: #FEFDFA;
+    padding: 2px 7px;
+    z-index: 2;
+}
+
+
+/* =====================================
+   ACTIVE DECISION PATH
+===================================== */
+
+.tree-card.active-node {
+    outline: 3px solid #A29BBB;
+    outline-offset: 5px;
+    box-shadow: 0 0 18px rgba(162, 155, 187, 0.35);
+    transform: scale(1.04);
+}
+
+.tree-branch.active-branch::before {
+    background: #A29BBB;
+    width: 3px;
+}
+
+.tree-branch.active-branch > .branch-label {
+    color: #214832;
+    font-weight: 800;
+    background: #E9E5F0;
+    border-radius: 5px;
+}
+
+
+/* DECISION PATH EXPLORER */
+
+#pathExplorerContainer h3 {
+    color: #214832;
+    font-family: Georgia, serif;
+    margin-bottom: 18px;
+}
+
+#pathExplorerContainer p {
+    color: #55594F;
+    padding: 12px 15px;
+    margin: 10px 0;
+    background: #F7F6F0;
+    border-left: 3px solid #A29BBB;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+#pathExplorerContainer h3:last-child {
+    background: #EDE9F3;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+}

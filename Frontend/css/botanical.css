@@ -1,0 +1,790 @@
+
+/* =========================================
+   IRIS AI - BOTANICAL DISCOVERY
+   Soft Ivory Botanical Design System
+========================================= */
+
+.botanical-page {
+    --ivory: #F8F6EF;
+    --ivory-deep: #F0EDE2;
+    --surface: #FFFDF8;
+
+    --forest: #344D3B;
+    --sage: #738B72;
+    --sage-light: #E7EDE3;
+
+    --lavender: #8E829F;
+    --lavender-light: #F0ECF4;
+
+    --text-primary: #303B32;
+    --text-secondary: #74796F;
+
+    --border: #E5E1D6;
+    --shadow: 0 12px 35px rgba(54, 69, 54, 0.08);
+
+    background: var(--ivory);
+    color: var(--text-primary);
+    font-family: 'DM Sans', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.botanical-page * {
+    box-sizing: border-box;
+}
+
+.botanical-page a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.botanical-page img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.botanical-header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(248, 246, 239, 0.92);
+    border-bottom: 1px solid var(--border);
+}
+
+.botanical-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--forest) !important;
+}
+
+.back-home {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--forest) !important;
+    transition: 0.3s ease;
+}
+
+.back-home:hover {
+    color: var(--lavender) !important;
+    transform: translateX(-4px);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.botanical-hero {
+    min-height: 390px;
+    padding: 90px 20px 85px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(142, 130, 159, 0.10),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #F8F6EF,
+            #F1F0E7
+        );
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+
+    background: var(--sage-light);
+    color: var(--forest);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.botanical-hero h1 {
+    max-width: 850px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    font-weight: 600;
+    color: var(--forest);
+    margin: 0 0 18px;
+}
+
+.botanical-hero h1 span {
+    color: var(--lavender);
+    font-style: italic;
+}
+
+.botanical-hero p {
+    max-width: 620px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--text-secondary);
+    margin: 0 0 28px;
+}
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 25px;
+    border-radius: 30px;
+
+    background: var(--forest);
+    color: #FFFFFF !important;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    box-shadow: 0 7px 18px rgba(52, 77, 59, 0.16);
+    transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+    background: var(--sage);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(52, 77, 59, 0.20);
+}
+
+/* =========================================
+   COMMON SECTION HEADINGS
+========================================= */
+
+.species-section,
+.species-details {
+    width: min(1180px, 86%);
+    margin: auto;
+}
+
+.species-section {
+    padding: 75px 0 65px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.section-heading > span {
+    color: var(--lavender);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: clamp(27px, 4vw, 39px);
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+/* =========================================
+   SPECIES CARDS
+========================================= */
+
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.species-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.species-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 20px 42px rgba(54, 69, 54, 0.13);
+}
+
+.species-card > img {
+    height: 235px;
+    transition: transform 0.6s ease;
+}
+
+.species-card:hover > img {
+    transform: scale(1.045);
+}
+
+.species-content {
+    padding: 24px;
+}
+
+.species-content > span {
+    color: var(--lavender);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.species-content h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: 23px;
+    margin: 11px 0;
+}
+
+.species-content p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 45px;
+}
+
+.species-content a {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--forest);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.species-content a:hover {
+    color: var(--lavender);
+    transform: translateX(4px);
+}
+
+/* =========================================
+   DETAILED SPECIES PROFILES
+========================================= */
+
+.species-details {
+    padding: 30px 0 85px;
+}
+
+.species-profile {
+    scroll-margin-top: 35px;
+    margin-bottom: 45px;
+    padding: 38px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--sage);
+    border-radius: 16px;
+
+    box-shadow: var(--shadow);
+}
+
+.species-profile:nth-child(2) {
+    border-left-color: var(--lavender);
+}
+
+.species-profile:nth-child(3) {
+    border-left-color: #A38C69;
+}
+
+.species-profile h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 31px;
+    color: var(--forest);
+    margin: 0 0 16px;
+}
+
+.species-profile p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--text-secondary);
+}
+
+/* =========================================
+   INFORMATION PANELS
+   Use these classes when adding content
+========================================= */
+
+.botanical-info {
+    background: var(--sage-light);
+    border: 1px solid #DCE5D8;
+    border-radius: 13px;
+    padding: 22px;
+    margin-top: 22px;
+}
+
+.botanical-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+.botanical-info p {
+    margin: 0;
+    color: #566457;
+}
+
+.botanical-comparison {
+    background: var(--lavender-light);
+    border: 1px solid #E4DCEB;
+    border-radius: 15px;
+    padding: 28px;
+    margin: 35px 0;
+}
+
+.botanical-comparison h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.botanical-facts {
+    background: #F4F0E6;
+    border: 1px solid #E9E0CE;
+    border-radius: 15px;
+    padding: 26px;
+    margin: 30px 0;
+}
+
+.botanical-facts h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    margin-top: 0;
+}
+
+.botanical-facts li {
+    color: var(--text-primary);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 9px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .species-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .species-card:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 13px);
+        justify-self: center;
+    }
+
+    .species-section,
+    .species-details {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .botanical-header {
+        padding: 17px 5%;
+    }
+
+    .botanical-logo {
+        font-size: 21px;
+    }
+
+    .back-home {
+        font-size: 12px;
+    }
+
+    .botanical-hero {
+        min-height: 350px;
+        padding: 70px 22px;
+    }
+
+    .botanical-hero h1 {
+        font-size: 36px;
+    }
+
+    .botanical-hero p {
+        font-size: 13px;
+    }
+
+    .species-section,
+    .species-details {
+        width: 90%;
+    }
+
+    .species-section {
+        padding: 55px 0 40px;
+    }
+
+    .species-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .species-card:last-child {
+        width: 100%;
+        grid-column: auto;
+    }
+
+    .species-card > img {
+        height: 230px;
+    }
+
+    .species-profile {
+        padding: 23px;
+        margin-bottom: 25px;
+    }
+
+    .species-profile h2 {
+        font-size: 26px;
+    }
+
+    .botanical-comparison,
+    .botanical-facts {
+        padding: 20px;
+    }
+}
+
+
+
+/* OFFICIAL INFORMATION LINK */
+
+.botanical-page .official-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 18px;
+
+    background: var(--forest);
+    color: #FFFFFF;
+
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.botanical-page .official-link:hover {
+    background: var(--sage);
+    transform: translateY(-3px);
+}
+
+/* IMAGE LIGHTBOX */
+
+.image-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+    background: rgba(30, 39, 31, 0.90);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+.image-lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.image-lightbox img {
+    width: auto;
+    max-width: 90%;
+    max-height: 78vh;
+    object-fit: contain;
+
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.lightbox-caption {
+    color: #FFFFFF;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+
+    background: transparent;
+    border: none;
+    color: #FFFFFF;
+
+    font-size: 38px;
+    cursor: pointer;
+}
+
+/* BACK TO TOP */
+
+.back-to-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 1000;
+
+    width: 46px;
+    height: 46px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: var(--forest);
+    color: #FFFFFF;
+
+    font-size: 24px;
+    cursor: pointer;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--sage);
+    transform: translateY(-4px);
+}
+
+
+
+/* =========================================
+   SPECIES PROFILE IMAGE + DESCRIPTION
+========================================= */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.profile-layout > img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.profile-description h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: var(--forest);
+    margin-top: 0;
+}
+
+.profile-description p {
+    color: var(--text-secondary);
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+/* =========================================
+   COMPARISON TABLE
+========================================= */
+
+.comparison-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 680px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background: var(--forest);
+    color: #FFFFFF;
+    padding: 17px 14px;
+    font-size: 13px;
+}
+
+.comparison-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.comparison-table td:first-child {
+    color: var(--forest);
+    font-weight: 700;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background: var(--ivory);
+}
+
+.comparison-table tbody tr:hover {
+    background: var(--sage-light);
+}
+
+.comparison-note {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 17px;
+}
+
+/* =========================================
+   BOTANICAL FACTS
+========================================= */
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.fact-card {
+    background: var(--surface);
+    padding: 27px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.fact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.fact-number {
+    color: var(--lavender);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.fact-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest);
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.fact-card p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   BOTANICAL REFERENCES
+========================================= */
+
+.botanical-references {
+    width: min(1180px, 86%);
+    margin: 0 auto 80px;
+    padding: 35px;
+    background: var(--lavender-light);
+    border: 1px solid #E4DCEB;
+    border-radius: 16px;
+}
+
+.reference-links {
+    display: grid;
+    gap: 13px;
+}
+
+.reference-links a {
+    padding: 15px 18px;
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--forest);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.reference-links a:hover {
+    transform: translateX(5px);
+    background: var(--sage-light);
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-layout > img {
+        height: 250px;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .botanical-references {
+        width: 90%;
+        padding: 22px;
+    }
+}
+
+/* Fix species card image positioning */
+.species-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    object-position: center center;
+    display: block;
+    margin: 0 auto;
+}
+
+.species-profile img {
+    width: 100%;
+    max-width: 380px;
+    height: 320px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}

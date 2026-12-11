@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Machine Learning | IRIS AI</title>
+
+    <link rel="stylesheet" href="./css/ML.css">
+</head>
+<script src="./javascript/MachineLearning.js"></script>
+
+<body>
+
+    <main class="ml-page">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="ml-hero">
+
+            <span class="section-label">
+                UNDERSTANDING THE TECHNOLOGY
+            </span>
+
+            <h1>
+                Inside the <span>Machine Learning Model</span>
+            </h1>
+
+            <p>
+                Explore how our trained Decision Tree Classifier
+                learns patterns from Iris flower measurements
+                and makes classification decisions.
+            </p>
+
+        </section>
+
+
+        <!-- MODEL OVERVIEW -->
+        <section class="model-overview">
+
+            <h2>Model Architecture</h2>
+
+            <div class="model-stats">
+
+                <div class="stat-card">
+                    <h3 id="totalNodes">19</h3>
+                    <p>Total Nodes</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="treeDepth">6</h3>
+                    <p>Maximum Depth</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>3</h3>
+                    <p>Output Classes</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRAINED DECISION TREE -->
+        <section class="trained-tree-section">
+
+            <h2>Trained Decision Tree Structure</h2>
+
+            <p>
+                Each node represents a learned decision
+                based on the Iris dataset.
+            </p>
+
+            <div id="decisionTreeContainer">
+
+                <p id="treeLoadingMessage">
+                    Loading trained Decision Tree...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DECISION PATH EXPLORER -->
+        <section class="path-explorer">
+
+            <h2>Decision Path Explorer</h2>
+
+            <p>
+                Enter flower measurements to understand
+                how the trained model reaches its prediction.
+            </p>
+
+            <div id="pathExplorerContainer">
+                Decision path will appear here.
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

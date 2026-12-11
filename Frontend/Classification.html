@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IRIS AI | Smart Classification</title>
+
+    <!-- Main Website Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Classification Page Styles -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- JavaScript -->
+    <script src="./javascript/script.js" defer></script>
+</head>
+
+<body class="classification-page">
+
+    <!-- Navigation -->
+    <header class="class-nav">
+        <a href="index.html" class="class-logo">
+            IRIS<span>AI.</span>
+        </a>
+
+        <a href="index.html" class="class-back">
+            ← Back to Home
+        </a>
+    </header>
+
+    <main class="classification-container">
+
+        <!-- Page Heading -->
+        <section class="class-heading">
+            <span class="class-eyebrow">
+                BOTANICAL INTELLIGENCE PLATFORM
+            </span>
+
+            <h1>Smart Classification</h1>
+
+            <p>
+                Every flower has a story.
+                Discover its identity through intelligent
+                measurements and botanical analysis.
+            </p>
+        </section>
+
+        <!-- Classification Form -->
+        <section class="measurement-card">
+
+            <div class="measurement-header">
+                <div>
+                    <span class="section-label">ANALYSIS INPUT</span>
+                    <h2>Flower Measurements</h2>
+                    <p>Enter the four dimensions of your Iris flower.</p>
+                </div>
+
+                <div class="measurement-icon">✿</div>
+            </div>
+
+            <form id="irisForm">
+
+                <div class="measurement-grid">
+
+                    <div class="measurement-field">
+                        <label for="sepalLength">
+                            <span>01</span> Sepal Length
+                        </label>
+
+                        <div class="input-wrapper">
+                            <input
+                                type="number"
+                                id="sepalLength"
+                                placeholder="e.g. 5.1"
+                                step="any"
+                                min="0"
+                                required
+                            >
+                            <span>cm</span>
+                        </div>
+                    </div>
+
+                    <div class="measurement-field">
+                        <label for="sepalWidth">
+                            <span>02</span> Sepal Width
+                        </label>
+
+                        <div class="input-wrapper">
+                            <input
+                                type="number"
+                                id="sepalWidth"
+                                placeholder="e.g. 3.5"
+                                step="any"
+                                min="0"
+                                required
+                            >
+                            <span>cm</span>
+                        </div>
+                    </div>
+
+                    <div class="measurement-field">
+                        <label for="petalLength">
+                            <span>03</span> Petal Length
+                        </label>
+
+                        <div class="input-wrapper">
+                            <input
+                                type="number"
+                                id="petalLength"
+                                placeholder="e.g. 1.4"
+                                step="any"
+                                min="0"
+                                required
+                            >
+                            <span>cm</span>
+                        </div>
+                    </div>
+
+                    <div class="measurement-field">
+                        <label for="petalWidth">
+                            <span>04</span> Petal Width
+                        </label>
+
+                        <div class="input-wrapper">
+                            <input
+                                type="number"
+                                id="petalWidth"
+                                placeholder="e.g. 0.2"
+                                step="any"
+                                min="0"
+                                required
+                            >
+                            <span>cm</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="measurement-note">
+                    <span>ⓘ</span>
+                    All measurements must be entered in centimetres (cm).
+                </div>
+
+                <button type="submit" id="classifyBtn">
+                    <span>Classify Flower</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+            </form>
+
+            <p id="statusMessage" class="status-message"
+               role="status" aria-live="polite"></p>
+
+        </section>
+
+        <!-- Prediction Result -->
+        <section class="classification-result" id="resultSection"
+                 aria-live="polite" hidden>
+
+            <div class="result-heading">
+                <span class="section-label">AI ANALYSIS COMPLETE</span>
+                <h2>Classification Result</h2>
+                <p>Your flower's predicted botanical identity.</p>
+            </div>
+
+            <div class="result-content">
+
+                <div class="result-image-container">
+                    <img id="speciesImage"
+                         src=""
+                         alt="Predicted Iris flower species"
+                         hidden>
+
+                    <div id="imageFallback">
+                        ✿
+                    </div>
+                </div>
+
+                <div class="result-details">
+
+                    <span class="section-label">
+                        IDENTIFIED SPECIES
+                    </span>
+
+                    <h3 id="speciesName">Species Name</h3>
+
+                    <p id="speciesDescription"></p>
+
+                    <div class="confidence-box" id="confidenceBox" hidden>
+                        <span>Model Confidence</span>
+                        <strong id="confidenceValue"></strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="explanation-section">
+
+                <h3>Why this species?</h3>
+
+                <p id="decisionExplanation"></p>
+
+                <h3>Feature Importance</h3>
+
+                <p class="explanation-caption">
+                    Overall contribution of each measurement
+                    to the trained Decision Tree model.
+                </p>
+
+                <div id="importanceList"></div>
+
+                <h3>Decision Path</h3>
+
+                <p id="decisionPath"></p>
+
+            </div>
+
+            
+
+            <button type="button" id="resetBtn" class="reset-button">
+                ↻ Classify Another Flower
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="class-footer">
+        <div class="footer-line"></div>
+
+        <p>
+            IRIS AI · Intelligent Botanical Classification
+        </p>
+
+        <span>
+            Exploring nature through artificial intelligence.
+        </span>
+    </footer>
+
+</body>
+</html>
