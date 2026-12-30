@@ -98,7 +98,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!form) return;
 
-    const API_URL = "http://127.0.0.1:8000/predict";
+    const API_URL = "https://codealpha-task3-1.onrender.com/predict";
 
     const classifyBtn = document.getElementById("classifyBtn");
     const statusMessage = document.getElementById("statusMessage");

@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", async () => {
 
-    const API_URL = "http://127.0.0.1:8000/tree";
+    const API_URL = "https://codealpha-task3-1.onrender.com/tree";
 
 
 // Retrieve measurements from Smart Classification
