@@ -19,7 +19,7 @@ app.add_middleware(
 )
 
 # Load trained model
-model = joblib.load("iris_model.pkl")
+model = joblib.load("Iris_model.pkl")
 
 
 # Input data structure
