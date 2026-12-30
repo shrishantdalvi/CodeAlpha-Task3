@@ -179,7 +179,7 @@ if (savedMeasurements) {
         if (currentMeasurements) {
 
             const predictionResponse = await fetch(
-                "http://127.0.0.1:8000/predict",
+                "https://codealpha-task3-1.onrender.com/predict",
                 {
                     method: "POST",
                     headers: {
